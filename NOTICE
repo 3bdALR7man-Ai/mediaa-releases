@@ -1,0 +1,102 @@
+mediaa — third-party notices
+============================
+
+mediaa is proprietary software; all rights reserved. Nothing in this file
+grants any licence to mediaa itself. It lists the third-party components that
+mediaa is distributed with, and carries the notices their licences require.
+
+Last checked against the build of 2026-09-19 (see docs/DECISIONS.md D-074).
+
+
+1. Native code inside the app
+-----------------------------
+
+`libass.so` is shipped inside the app package for every supported ABI. It
+renders ASS/SSA subtitles, which is how Arabic subtitles keep their styling.
+The app loads it at run time; it is a separate shared library, and the
+obligations below belong to it, not to mediaa's own code.
+
+It is built by:
+
+    ass-media / ass-kt 0.5.1  (io.github.peerless2012)
+    MIT licence
+    https://github.com/peerless2012/libass-android
+
+and it contains, linked into that one file:
+
+  * libass — ISC licence
+    https://github.com/libass/libass
+
+  * FriBidi 1.0.16 — GNU Lesser General Public License, version 2.1 or later
+    https://github.com/fribidi/fribidi
+    (the version is the one recorded inside the shipped binary)
+
+  * FreeType — used under the FreeType Licence (FTL), which that project
+    offers as an alternative to the GPL. The FTL asks for this credit, in
+    exactly these words:
+
+        Portions of this software are copyright © The FreeType Project
+        (www.freetype.org). All rights reserved.
+
+    https://gitlab.freedesktop.org/freetype/freetype
+
+  * HarfBuzz — MIT ("Old MIT") licence
+    https://github.com/harfbuzz/harfbuzz
+
+The source of these components, and the instructions for building them into
+`libass.so`, are available. The build used here is the one published at
+https://github.com/peerless2012/libass-android at its 0.5.1 release, and the
+source of libass together with the script that builds it is published beside
+every mediaa release, in the same place the application is downloaded from
+(https://github.com/3bdALR7man-Ai/mediaa-releases).
+
+FriBidi is covered by the LGPL-2.1: the rights that licence gives — including
+obtaining its source and relinking it — apply to FriBidi and to the other
+components named in this section. They do not extend to mediaa.
+
+
+2. Libraries distributed with the app
+-------------------------------------
+
+Apache License 2.0:
+
+    AndroidX (Compose, TV Material, Room, WorkManager, Lifecycle,
+      Navigation 3, Media3, ProfileInstaller, Core and the rest)
+    Kotlin standard library, kotlinx.coroutines, kotlinx.serialization
+    Dagger and Hilt
+    OkHttp and Okio
+    Coil 3
+    ZXing Core
+
+MIT licence:
+
+    ass-media and ass-kt (see section 1)
+
+Ideas, not code (MIT licence):
+
+    NinjaSubs, by donsaud — https://github.com/donsaud/NinjaSubs
+    The Arabic subtitle cleanup in core/subtitles (v1.1 M5c, D-096) follows
+    the rules of its cleaners: direction of punctuation, sound descriptions
+    and speaker names, adverts with the translator's credit kept, spaces,
+    short timing overlaps, and diacritics. It is rewritten in Kotlin; no
+    NinjaSubs source is copied. Some of its test lines are used as examples in
+    our tests. Copyright (c) donsaud, MIT licence.
+
+
+3. Tools used to build and test, not distributed
+------------------------------------------------
+
+These never enter the application package; they are listed so the inventory is
+complete.
+
+    Android Gradle Plugin, Gradle, KSP  — Apache License 2.0
+    JUnit 4                             — Eclipse Public License 1.0
+    Truth, Turbine, Robolectric,
+      Roborazzi, MockWebServer          — Apache License 2.0
+    ICU4J                               — Unicode Licence
+    JNA (through Robolectric)           — Apache License 2.0 / LGPL-2.1, used
+                                          here under the Apache option
+
+No GPL-licensed or AGPL-licensed component is distributed with mediaa. The
+only copyleft obligation in the application is the LGPL-2.1 of FriBidi,
+inside `libass.so`, and section 1 says how it is met.
