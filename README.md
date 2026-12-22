@@ -10,9 +10,9 @@
 
 **[نزّل آخر نسخة](../../releases/latest)** · Android TV 9 وفوق · 14 ميجا
 
-<a href="media/mediaa-guide.mp4"><img src="media/guide-cover.jpg" width="860" alt="شرح استخدام mediaa بالفيديو"></a>
+<a href="https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4"><img src="media/guide-cover.jpg" width="860" alt="شرح استخدام mediaa بالفيديو"></a>
 
-[شاهد شرح الاستخدام](media/mediaa-guide.mp4) (أقل من دقيقتين)
+[شاهد شرح الاستخدام](https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4) (أقل من دقيقتين) · [نزّل الفيديو](../../raw/main/media/mediaa-guide.mp4)
 
 </div>
 
@@ -56,12 +56,12 @@
 - ترجمة عربية نظيفة: يشيل الإعلانات وأوصاف الأصوات، ويرتّب علامات الترقيم المقلوبة.
 
 **المكتبة**
-- Emby وJellyfin وPlex بنفس الشاشات. الدخول لـ Jellyfin يصير بـ Quick Connect بعد، ولـ Plex برمز من `plex.tv/link`.
+- نفس الشاشات لـ Emby وJellyfin وPlex. الدخول لـ Jellyfin يصير بـ Quick Connect بعد، ولـ Plex برمز من `plex.tv/link`.
 - ملف شخصي لكل واحد بالبيت، له مشاهداته ومفضلته.
 - بث مباشر من قوائم M3U وحسابات Xtream اللي تضيفها أنت.
 
 **إضافات تشتغل بس إذا ضبطتها**
-- [Seerr](https://github.com/seerr-team/seerr): تطلب الفيلم اللي مو عندك من التلفزيون.
+- طلب الأفلام اللي مو عندك من التلفزيون، عن طريق [Seerr](https://github.com/seerr-team/seerr).
 - إضافات Stremio اللي عندك رابطها. التطبيق ما يجي معه ولا إضافة.
 - ترجمات من OpenSubtitles وSubDL وSubSource بمفاتيحك.
 - تقييمات IMDb وRotten Tomatoes وMetacritic بمفتاح MDBList.
@@ -112,9 +112,9 @@ Get-FileHash .\mediaa-vX.Y.Z.apk -Algorithm SHA256
 
 ## الحقوق
 
-- mediaa برنامج مملوك وكل الحقوق محفوظة. المكوّنات الخارجية ورخصها في [`NOTICE`](NOTICE)، ومصدر libass منشور جنب كل إصدار.
+- تطبيق mediaa مملوك وكل الحقوق محفوظة. المكوّنات الخارجية ورخصها في [`NOTICE`](NOTICE)، ومصدر libass منشور جنب كل إصدار.
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
 - الصور والفيديو هني معروضة بأفلام مفتوحة: Cosmos Laundromat وBig Buck Bunny وCharge وElephants Dream وHERO وThe Daily Dweebs وWing It! وCaminandes، من [Blender Studio](https://studio.blender.org) برخصة Creative Commons Attribution، والترجمة العربية فيها سويناها للعرض. ومعها كلاسيكيات من الملكية العامة: Nosferatu وSherlock Jr. وThe General.
-- mediaa مستقل، وما له علاقة رسمية بـ Emby أو Jellyfin أو Plex أو Stremio أو أي خدمة مذكورة هني.
+- التطبيق مستقل، وما له علاقة رسمية بـ Emby أو Jellyfin أو Plex أو Stremio أو أي خدمة مذكورة هني.
 
 </div>
