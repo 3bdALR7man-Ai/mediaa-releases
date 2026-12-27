@@ -12,11 +12,30 @@
 
 <a href="https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4"><img src="media/guide-cover.jpg" width="860" alt="شرح استخدام mediaa بالفيديو"></a>
 
-[شاهد شرح الاستخدام](https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4) (دقيقتين) · [نزّل الفيديو](../../raw/main/media/mediaa-guide.mp4)
+[شاهد شرح الاستخدام](https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4) (دقيقتين ونص) · [نزّل الفيديو](../../raw/main/media/mediaa-guide.mp4)
 
 </div>
 
 <div dir="rtl">
+
+## الجديد بـ 2.3.1
+
+افتح أي فيلم واضغط «شغّل»، والتطبيق يلقاه لك من كل مصادرك. ورئيسيتك ترتبها على كيفك.
+
+<table>
+<tr>
+<td width="50%"><img src="media/sources.jpg" alt="شاشة المصادر"><br><b>مصادرك بمكان واحد:</b> إضافات Stremio، واشتراكك، وUsenet من التلفزيون نفسه.</td>
+<td width="50%"><img src="media/film-sources.jpg" alt="من وين نشغّله؟"><br><b>من وين نشغّله؟</b> يبدأ بأحسن نسخة لحاله، وإذا تبي مصدر ثاني اختره من تحت.</td>
+</tr>
+<tr>
+<td><img src="media/home-order.jpg" alt="ترتيب صفوف الرئيسية"><br><b>رتّب رئيسيتك:</b> قدّم الصف أو اخفه أو غيّر اسمه، وكل ملف شخصي له ترتيبه.</td>
+<td><img src="media/home-sources.jpg" alt="الرئيسية بصفوف من إضافة واشتراك"><br><b>ومصادرك فيها:</b> صف من إضافة، وتحته أفلام اشتراكك.</td>
+</tr>
+</table>
+
+<div align="center"><img src="media/sources-phone.jpg" width="860" alt="إضافة المصادر من الجوال"></div>
+
+**«ضيف من جوالك»:** الصق أي رابط، أو رسالة شركة الاشتراك كلها، والتطبيق يعرف شنو هي. وباقي الجديد والتصليحات في [ملاحظات 2.3.1](../../releases/tag/v2.3.1).
 
 ## ابدأ من هني
 
@@ -111,8 +130,6 @@
 - القائمة الوحدة انجرّبت بسيرفرين Jellyfin، مو مع Emby وPlex سوا.
 - البث المباشر ما انجرّب بعد على مزوّد حقيقي بعد آخر إصلاح.
 
-الجديد كله في [ملاحظات 2.3.1](../../releases/tag/v2.3.1).
-
 ## التحقق من الملف (اختياري)
 
 كل إصدار معاه بصمته `SHA-256`. على Windows:
@@ -133,7 +150,7 @@ Get-FileHash .\mediaa-vX.Y.Z.apk -Algorithm SHA256
 
 - تطبيق mediaa مملوك وكل الحقوق محفوظة. المكوّنات الخارجية ورخصها في [`NOTICE`](NOTICE)، ومصدر libass منشور جنب كل إصدار.
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
-- الصور والفيديو هني معروضة بأفلام مفتوحة: Cosmos Laundromat وBig Buck Bunny وCharge وElephants Dream وHERO وThe Daily Dweebs وWing It! وCaminandes، من [Blender Studio](https://studio.blender.org) برخصة Creative Commons Attribution، والترجمة العربية فيها سويناها للعرض. ومعها كلاسيكيات من الملكية العامة: Nosferatu وSherlock Jr. وThe General.
+- الصور والفيديو هني معروضة بأفلام مفتوحة: Cosmos Laundromat وBig Buck Bunny وCharge وElephants Dream وHERO وThe Daily Dweebs وWing It! وCaminandes، من [Blender Studio](https://studio.blender.org) برخصة Creative Commons Attribution، والترجمة العربية فيها سويناها للعرض. ومعها كلاسيكيات من الملكية العامة: Nosferatu وSherlock Jr. وThe General وSafety Last! وThe Cabinet of Dr. Caligari وThe Phantom of the Opera.
 - التطبيق مستقل، وما له علاقة رسمية بـ Emby أو Jellyfin أو Plex أو Stremio أو أي خدمة مذكورة هني.
 
 </div>
