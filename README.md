@@ -10,9 +10,9 @@
 
 **[نزّل آخر نسخة](../../releases/latest)** · Android TV 9 وفوق · 16 ميجا
 
-<a href="https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4"><img src="media/guide-cover.jpg" width="860" alt="شرح استخدام mediaa بالفيديو"></a>
+<a href="https://cdn.jsdelivr.net/gh/3bdALR7mann/mediaa-releases@main/media/mediaa-guide.mp4"><img src="media/guide-cover.jpg" width="860" alt="شرح استخدام mediaa بالفيديو"></a>
 
-[شاهد شرح الاستخدام](https://cdn.jsdelivr.net/gh/3bdALR7man-Ai/mediaa-releases@main/media/mediaa-guide.mp4) (دقيقتين ونص) · [نزّل الفيديو](../../raw/main/media/mediaa-guide.mp4)
+[شاهد شرح الاستخدام](https://cdn.jsdelivr.net/gh/3bdALR7mann/mediaa-releases@main/media/mediaa-guide.mp4) (دقيقتين ونص) · [نزّل الفيديو](../../raw/main/media/mediaa-guide.mp4)
 
 </div>
 
